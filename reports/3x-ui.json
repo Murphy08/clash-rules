@@ -15,8 +15,8 @@
     },
     "ChinaDomain": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ChinaDomain.yaml",
-      "sha256": "1c37f48790d6ff3427aa5176e06607ceab51cb8dd740c9ac8ca8d01039180260",
-      "entries": 635
+      "sha256": "d95eadc4d8ecd81e79128740e574bafd43b24df3783bd08e36d3d5e4ee100f80",
+      "entries": 643
     },
     "ChinaIp": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ChinaIp.yaml",
@@ -30,8 +30,8 @@
     },
     "BanAD": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/BanAD.yaml",
-      "sha256": "e3c2e3520a5f715b872bf6d381e771e1cb092c64f90bc5caba7d1938998f432d",
-      "entries": 590
+      "sha256": "7fc32367e73ad2a5623b831ffc71b82bc42fff59d446789fb3124630c244d836",
+      "entries": 589
     },
     "BanProgramAD": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/BanProgramAD.yaml",
@@ -39,9 +39,9 @@
       "entries": 1016
     }
   },
-  "output_sha256": "c0cb8bd4e4c4a7b120eb31023691684d13b9e52f1de66f9783cfa9ead771dc18",
+  "output_sha256": "4bdcddeb7e8368f838c3995f172a7358612b6b713f7309108ce7bece23ba1b5e",
   "output": "dist/3x-ui.yaml",
-  "rule_count": 14203,
+  "rule_count": 14210,
   "proxy_groups": [
     "节点选择",
     "PROXY",
