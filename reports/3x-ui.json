@@ -25,8 +25,8 @@
     },
     "ProxyGFWlist": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ProxyGFWlist.yaml",
-      "sha256": "2e2943b0f17c68ebaca20b7388e7d1deb2f4c31cf3cac4c2622010aab4c15df6",
-      "entries": 4415
+      "sha256": "740f0cd829c597ce59dfd930d80d4d19be85d7a2eb1e949e04fba8844201bf64",
+      "entries": 4418
     },
     "BanAD": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/BanAD.yaml",
@@ -39,9 +39,9 @@
       "entries": 1016
     }
   },
-  "output_sha256": "4bdcddeb7e8368f838c3995f172a7358612b6b713f7309108ce7bece23ba1b5e",
+  "output_sha256": "20eb8b54b054e5b70b07ec14aecc78470c6c3092bfe41017b7fa8fc595131cd7",
   "output": "dist/3x-ui.yaml",
-  "rule_count": 14210,
+  "rule_count": 14213,
   "proxy_groups": [
     "节点选择",
     "PROXY",
